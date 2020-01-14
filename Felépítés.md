@@ -73,7 +73,11 @@ A tankhoz mindenképp szükségünk volt egy iránytűre és egy gyro szenzorra,
 
 * GY-521
 
+![](https://img.gkbcdn.com/s3/p/2015-04-23/gy-521-mpu-6050-module-three-axis-accelerometer-sensor-module-for-arduino-raspberry-pi-avr-arm-1571984729622.jpg)
+
 * GY-271
+
+![](http://rassoft.net/rassoftshop/426-large_default/arduino-gy-271-3-axis-magnetic-electronic-compass.jpg)
 
 Távolságmérésre a **HC-SR04** nevezetű szenzort használjuk, mivel ár-értékben egy kifejezetten jó válaszás.
 
