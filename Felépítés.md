@@ -1,4 +1,4 @@
-**###     Szügségünk van a tank főbb alkatrészeinek választására:**
+### **    Szügségünk van a tank főbb alkatrészeinek választására:**
 
 Vezérlőegység : Raspberry pi (mi 3 b modelt választottunk, de a kód minimális átalakítással működik az új verziókkal is)
     A Váz, illetve a motrok : A mi projektünkben egy kész vázat választottunk
