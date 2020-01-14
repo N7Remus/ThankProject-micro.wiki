@@ -2,7 +2,7 @@
 # Vezérlőegység és Feladatai
 A programlogika végrehajtása, és a felhasználó felé a kommunikációs csatorna biztosítása.
 
-A projektünk során mi egy "Raspberry pi 3 b" modellt használtunk. 
+A projektünk során mi egy **"Raspberry pi 3 b"** modellt használtunk. 
 Ennek főbb specifikációi, melyek alapján választottuk:
 *	Processzor : Broadcom BCM2837B0, Cortex-A53 (ARMv8) 64-bit SoC @ 1.4GHz
 *	Memória : 1GB LPDDR2 SDRAM
@@ -21,7 +21,7 @@ Raspberry pi (mi 3 b modelt választottunk, de a kód minimális átalakítássa
 # Váz, illetve a motrok : 
 
 Ennek az elemnek a lényege a tank mozgatása.
-A tank vázának egy "3V-9V DIY Shock Absorbed Smart Robot Tank Chassis Car Kit"-et használtunk.
+A tank vázának egy **"3V-9V DIY Shock Absorbed Smart Robot Tank Chassis Car Kit"**-et használtunk.
 Ennek főbb specifikációi, melyek alapján választottuk:
 *	Ár-érték arány
 *	Méret
