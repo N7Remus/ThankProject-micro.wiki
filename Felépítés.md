@@ -1,6 +1,5 @@
-### Szügségünk van a tank főbb alkatrészeinek választására:**
-## Vezérlőegység : 
-# Feladatai
+### Szügségünk van a tank főbb alkatrészeinek választására:
+# Vezérlőegység és Feladatai
 A programlogika végrehajtása, és a felhasználó felé a kommunikációs csatorna biztosítása.
 
 A projektünk során mi egy "Raspberry pi 3 b" modellt használtunk. 
