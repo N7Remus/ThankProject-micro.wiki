@@ -54,3 +54,13 @@ Egy H-bridget használunk a motrok vezérlésére. (**L298N Dual H Bridge Steppe
 *	Ennek lényege a pólusok megcserélése, illetve a pwm jel alapjáni vezérlés biztosítása.
 A dc motrok jellegzetessége hogy az irányuk vátoztatható a pólusok megcserélésével.
 ![](https://imgaz1.staticbg.com/thumb/large/upload/SKU030020/20120331100352718.JPG)
+
+# Szenzorok 
+
+A tank mostmár tudna mozogni van vezérlője, tápja, és egy váza motorral amihez van illesztőnk.
+De szenzorokkal sokkal érdekesebbé tehetjük a működését.
+Az érzékelő vagy szenzor olyan elem, amely egy mérendő tulajdonságtól függő jelet szolgáltat.	
+ Az első prioritás egy webcamera szenzor volt, amire gondoltunk. Míg a raspberry támogatja a kamera szenzorokat a saját portján,
+ az usb-s kamerák olcsobb választásnak tűntek. A szalagkábellel való dolgozás nehézkes, ha nem áll rendelkezésre a megfelelő
+ szerkezeti támasz.
+
