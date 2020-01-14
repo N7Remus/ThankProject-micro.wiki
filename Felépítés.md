@@ -58,9 +58,28 @@ A dc motrok jellegzetessége hogy az irányuk vátoztatható a pólusok megcser�
 # Szenzorok 
 
 A tank mostmár tudna mozogni van vezérlője, tápja, és egy váza motorral amihez van illesztőnk.
+
 De szenzorokkal sokkal érdekesebbé tehetjük a működését.
+
 Az érzékelő vagy szenzor olyan elem, amely egy mérendő tulajdonságtól függő jelet szolgáltat.	
- Az első prioritás egy webcamera szenzor volt, amire gondoltunk. Míg a raspberry támogatja a kamera szenzorokat a saját portján,
- az usb-s kamerák olcsobb választásnak tűntek. A szalagkábellel való dolgozás nehézkes, ha nem áll rendelkezésre a megfelelő
- szerkezeti támasz.
+
+Az első prioritás egy webcamera szenzor volt, amire gondoltunk. Míg a raspberry támogatja a kamera szenzorokat a saját portján,
+az usb-s kamerák olcsobb választásnak tűntek. A szalagkábellel való dolgozás nehézkes, ha nem áll rendelkezésre a megfelelő
+szerkezeti támasz.
+
+A tankhoz mindenképp szükségünk volt egy iránytűre és egy gyro szenzorra, ezeket a feladatokategy **MPU9250**-as egység látja el (a mi szenzorunk meghibásodott tesztelés közben karácsonykor, és ez azt jelentette, hogy magyarországról kellett beszereznünk).
+Érdekesség, hogy az **MPU9250** al egységeit külön is meg lehet vásárolni míg ezek ára nem oly olcsó, mit a kínai 3 az 1 ben megoldás, még így is olcsóbban jöttünk ki.
+**GY-521** és **GY-271** modulokból valósítottuk meg a működést.
+
+* GY-521
+
+* GY-271
+
+Távolságmérésre a **HC-SR04** nevezetű szenzort használjuk, mivel ár-értékben egy kifejezetten jó válaszás.
+
+* HC-SR04
+
+Hőmérsékletmérésre a **DHT11**- elnevezésű szenzort választottuk, ugyanakkor a **DHT22** nagyobb precizitással működne.
+
+* DHT11
 
