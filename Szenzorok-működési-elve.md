@@ -1,4 +1,5 @@
 # Raspberry python gpio kezelés
+Alapvető gpio kezelés
 ```python
 import time                   ## Az idözítéshez szükséges library importálása 
 import RPi.GPIO as GPIO       ## A GPIO portot kezelő library importálása
