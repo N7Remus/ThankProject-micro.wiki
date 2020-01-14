@@ -28,3 +28,22 @@ Ennek főbb specifikációi, melyek alapján választottuk:
 *	2 db dc motorral szerelt
 *	A váz összeszerelve érkezett meg
 *	Épp volt egy kéznél
+
+
+
+# Tápegység(ek)
+
+A vezérlő, illetve a többi alkatrész áram és feszültségfelvételének biztosítása.
+Mi egy **"DC 12V 8000mAh Super Rechargeable Portable Lithium - ion Battery Pack"**-ot, illetve egy
+**Lenovo 5000mAh** (Itt a márka nem számít nekünk ez volt elérhető) külső akumlátort használunk.
+Ennek főbb specifikációi, melyek alapján választottuk:
+
+*	Kapacitás
+*	Integrált töltésvezérlő
+* 	Ár
+
+A Raspberry Pi megtáplálásához fontos egy stabil tápegység.
+A vázunk 12v on működik. Ehhez egy külön tápegységet vásároltunk (12v 8000 mA max 6A, integrált töltésvezérlővel)
+** LM2596 DC-DC step down ** modullal képesek vagyunk ellátni a raspberry-t.
+A tankot ellátjuk még egy további külső akkumulátorral is, mivel túl gyorsan merítették a motrok, illetve a vezérlő eggyütt.
+
