@@ -71,19 +71,20 @@ A tankhoz mindenképp szükségünk volt egy iránytűre és egy gyro szenzorra,
 Érdekesség, hogy az **MPU9250** al egységeit külön is meg lehet vásárolni míg ezek ára nem oly olcsó, mit a kínai 3 az 1 ben megoldás, még így is olcsóbban jöttünk ki.
 **GY-521** és **GY-271** modulokból valósítottuk meg a működést.
 
-* GY-521
+* GY-521 (MPU6050) gyroszkóp, gyorsulás szenzor
 
 ![](https://img.gkbcdn.com/s3/p/2015-04-23/gy-521-mpu-6050-module-three-axis-accelerometer-sensor-module-for-arduino-raspberry-pi-avr-arm-1571984729622.jpg)
 
-* GY-271
+* GY-271 (HMC5883L) 3 tengelyes digitális iránytű
 
 ![](http://rassoft.net/rassoftshop/426-large_default/arduino-gy-271-3-axis-magnetic-electronic-compass.jpg)
 
 Távolságmérésre a **HC-SR04** nevezetű szenzort használjuk, mivel ár-értékben egy kifejezetten jó válaszás.
 
-* HC-SR04
-
+* HC-SR04 Ultrahang-szenzor
+![](http://www.malnasuli.hu/wp-content/uploads/2018/07/Interfacing-Raspberry-Pi-with-HC-SR04.jpg)
 Hőmérsékletmérésre a **DHT11**- elnevezésű szenzort választottuk, ugyanakkor a **DHT22** nagyobb precizitással működne.
 
-* DHT11
+* DHT11 Hőmérséklet és páratartalom szenzor
+![](https://components101.com/sites/default/files/component_pin/DHT11%E2%80%93Temperature-Sensor-Pinout.jpg)
 
