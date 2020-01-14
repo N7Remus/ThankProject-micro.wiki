@@ -14,8 +14,8 @@ Ennek főbb specifikációi, melyek alapján választottuk:
 *	CSI kamera port a Raspberry Pi kamera csatlakoztatásához
 *	Adattárolásra Micro SD  kártyat használ
 *	5V/2.5A DC bemeneti feszültségen üzemel
-
 Raspberry pi (mi 3 b modelt választottunk, de a kód minimális átalakítással működik az új verziókkal is)
+![](https://www.rpibolt.hu/img/15922/RPI-3141592/RPI-3141592.jpg?time=1575151362)
 
 
 # Váz, illetve a motrok : 
@@ -28,7 +28,7 @@ Ennek főbb specifikációi, melyek alapján választottuk:
 *	2 db dc motorral szerelt
 *	A váz összeszerelve érkezett meg
 *	Épp volt egy kéznél
-
+![](https://imgaz2.staticbg.com/thumb/large/oaupload/banggood/images/F5/F9/8d2e3ea0-e572-4ccf-947e-07791e2efa3d.jpg)
 
 
 # Tápegység(ek)
@@ -46,6 +46,7 @@ A Raspberry Pi megtáplálásához fontos egy stabil tápegység.
 A vázunk 12v on működik. Ehhez egy külön tápegységet vásároltunk (12v 8000 mA max 6A, integrált töltésvezérlővel)
 ** LM2596 DC-DC step down ** modullal képesek vagyunk ellátni a raspberry-t.
 A tankot ellátjuk még egy további külső akkumulátorral is, mivel túl gyorsan merítették a motrok, illetve a vezérlő eggyütt.
+![](https://img.banggood.com/images/upload/2014/01/SKU204060/1.jpg)
 
 # Illesztő(k)
 Feladata különbözö feszültségen működő áramkörök összekötése, illesztése.
