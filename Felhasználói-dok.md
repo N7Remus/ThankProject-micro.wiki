@@ -109,4 +109,27 @@ Mentés ide: „master.zip”
 master.zip              [  <=>               ]  51,97K   168KB/s    idő 0,3s
 
 2020-01-11 18:34:59 (168 KB/s) -- „master.zip” mentve [53214]
+
+git parancs eredménye:
+Cloning into 'ThankProject-micro'...
+remote: Enumerating objects: 193, done.
+remote: Counting objects: 100% (193/193), done.
+remote: Compressing objects: 100% (150/150), done.
+remote: Total 193 (delta 98), reused 80 (delta 38), pack-reused 0
+Receiving objects: 100% (193/193), 140.43 KiB | 866.00 KiB/s, done.
+Resolving deltas: 100% (98/98), done.
 ```
+
+Az alkalmazás python3- al futtathatjuk, viszont ehhez további modulok szügségesek.
+
+ezen modulok a python csomagban benne vannak:
+
+math
+
+time
+
+datetime
+
+os
+
+threading
