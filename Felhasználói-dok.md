@@ -87,7 +87,7 @@ be tudjuk állítani a hálózatot.
 bővítsük ki a filerendszer méretét.
 az interface beállításokba kapcsoljuk be az i2c kommunikációt.
 
-wget https:[//github.com/N7Remus/ThankProject-micro/archive/master.zip](//github.com/N7Remus/ThankProject-micro/archive/master.zip)
+wget [https://github.com/N7Remus/ThankProject-micro/archive/master.zip](//github.com/N7Remus/ThankProject-micro/archive/master.zip)
 vagy a
-git clone https:[//github.com/N7Remus/ThankProject-micro](//github.com/N7Remus/ThankProject-micro)
+git clone [https://github.com/N7Remus/ThankProject-micro](//github.com/N7Remus/ThankProject-micro)
 parancsal tehetjük meg.
