@@ -28,6 +28,7 @@ Ennek főbb specifikációi, melyek alapján választottuk:
 *	2 db dc motorral szerelt
 *	A váz összeszerelve érkezett meg
 *	Épp volt egy kéznél
+
 Fontos kiemelni azonban, ahogyan az a képen is látható,hogy a tank váza gyári állapotát tekintve nyitott "tetővel" érkezik. Ez felveti a benne lévő komponensek sérülésének a lehetőségét, illetve ilyen módon lényegesen kevesebb
 hellyel rendelkezünk az alkatrészek és a szenzorok számára. Éppen ezért úgy véltük hogy a legjobb megoldás az lenne,
 ha a tank vázának tetejét lefednénk egy méretre vágott (mi esetünkben víztiszta) műanyag plexi lemezzel.
