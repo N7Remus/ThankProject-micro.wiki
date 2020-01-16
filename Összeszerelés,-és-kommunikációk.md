@@ -80,6 +80,27 @@ A DHT11 szenzor bekötése sem bonyolultabb a VCC  csatlakozóját csatlakoztass
 
 ![](https://iotdesignpro.com/sites/default/files/inline-images/Circuit-Diagram-for-Sending-DHT11-Sensor-Data-to-IBM-Watson-Cloud-Platform-using-Raspberry-Pi.png)
 
+```python
+def DHT11_read():
+  # Érzékelő típusának beállítása : DHT11,DHT22 vagy AM2302
+    # A szenzorunk a következő GPIO-ra van kötve:
+    global temp, hum
+    gpio = 17
+
+    # Ha a read_retry eljárást használjuk. Akkor akár 15x is megpróbálja kiolvasni az érzékelőből az adatot (és minden olvasás előtt 2 másodpercet vár).
+    # humidity, temperature = Adafruit_DHT.read_retry(Adafruit_DHT.DHT11, gpio)
+    humidity, temperature = Adafruit_DHT.read(Adafruit_DHT.DHT11, gpio)
+    # A DHT11 kiolvasása nagyon érzékeny az időzítésre és a Pi alkalmanként
+    # nem tud helyes értéket kiolvasni. Ezért megnézzük, hogy helyesek-e a kiolvasott értékek.
+    if humidity is not None and temperature is not None:
+        temp = temperature # hőmérséklet
+        hum = humidity # páratartalom
+    else:
+        return "", ""
+
+```
+
+
 A  hc-sr04 szenzor esetében
 ```python
 VCC = 5v
@@ -91,6 +112,43 @@ GPIO_ECHO = 24 pin
 ![](https://stevieb9.github.io/rpi-hcsr04/hcsr04.png)
 
 ![](http://www.malnasuli.hu/wp-content/uploads/2018/07/Interfacing-Raspberry-Pi-with-HC-SR04.jpg)
+
+```python
+def distance():
+    global dist # globális változó a távolság számára
+    # set Trigger to HIGH
+    GPIO.output(GPIO_TRIGGER, True)
+
+    # set Trigger after 0.01ms to LOW
+    time.sleep(0.00001)
+    GPIO.output(GPIO_TRIGGER, False)
+
+    StartTime = time.time()
+    StopTime = time.time()
+
+    # save StartTime
+    # kezdési idő elmentése         //new
+    while GPIO.input(GPIO_ECHO) == 0:
+        StartTime = time.time()
+
+    # save time of arrival
+    # érkezési idő elmentése            //new
+    while GPIO.input(GPIO_ECHO) == 1:
+        StopTime = time.time()
+
+    # time difference between start and arrival
+    # időkülönbség indulás és érkezés között            //new
+    TimeElapsed = StopTime - StartTime
+    # multiply with the sonic speed (34300 cm/s)
+    # szorzás a szonikus sebességgel (34300 cm/s)           //new
+    # and divide by 2, because there and back
+    # és osztás kettővel az oda vissza út miatt         //new
+    distance = (TimeElapsed * 34300) / 2
+
+    dist = int(distance)
+
+
+```
 
 A fentiek alapján a távolság a következő egyenlettel számíthatjuk ki:
 
