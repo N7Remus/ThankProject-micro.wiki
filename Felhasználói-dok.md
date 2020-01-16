@@ -19,6 +19,6 @@ a banggood.com-oldaláról ez 12V on vesz fel max 3A-t motronként
 
 Ennek lényege a tank mozgatása, főbb tulajdonságok amire érdemes figyelni:
 
-Méretek - elférnek e a szenzorok
+    Méretek - elférnek e a szenzorok
 
-Alkatrész minőség - nem mindegy milyen motrokkal érkezik
+    Alkatrész minőség - nem mindegy milyen motrokkal érkezik
