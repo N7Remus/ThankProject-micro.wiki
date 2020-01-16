@@ -34,3 +34,9 @@ A vázunk 12v on működik. Ehhez egy külön tápegységet vásároltunk (12v 1
 LM2596 DC-DC step down modullal képesek vagyunk ellátni a raspberry-t.
 
 A tankot ellátjuk még egy további külső akkumulátorral is, mivel túl gyorsan merítették a motrok, illetve a vezérlő eggyütt.
+
+*  Illesztő(k):
+
+egy H-bridget használunk a motrok vezérlésére.
+                    Ennek lényege a pólusok megcserélése, illetve a pwm jel alapjáni vezérlés biztosítása.
+                    A dc motrok jellegzetessége hogy az irányuk vátoztatható a pólusok megcserélésével.
