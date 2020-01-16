@@ -21,6 +21,8 @@ GPIO_ECHO = 24 pin
 
 ![](https://stevieb9.github.io/rpi-hcsr04/hcsr04.png)
 
+![](http://www.malnasuli.hu/wp-content/uploads/2018/07/Interfacing-Raspberry-Pi-with-HC-SR04.jpg)
+
 A fentiek alapján a távolság a következő egyenlettel számíthatjuk ki:
 
 ![](http://www.malnasuli.hu/wp-content/uploads/2018/07/keplet_s.png)
