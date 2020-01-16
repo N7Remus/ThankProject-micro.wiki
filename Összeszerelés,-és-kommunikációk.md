@@ -2,6 +2,71 @@
 
 ![](https://www.jameco.com/Jameco/workshop/circuitnotes/raspberry_pi_circuit_note_fig2.jpg)
 
+
+# Raspberry python gpio kezelés
+Alapvető gpio kezelés
+```python
+import time                   ## Az idözítéshez szükséges library importálása 
+import RPi.GPIO as GPIO       ## A GPIO portot kezelő library importálása
+GPIO.setmode(GPIO.BCM)      ## Tüske számozási mód beállítása
+GPIO.setup(33, GPIO.OUT)      ## A 33-as tüske beállítása kimenetnek
+while True:                   ## ciklus indítása
+  GPIO.output(33,True)  ## Led bekapcsolása
+  time.sleep(1)         ## 1 másodperc várakozás
+  GPIO.output(33,False) ## Led kikapcsolása
+  time.sleep(1)         ## 1 másodperc várakozás
+```
+RPi.GPIO könyvtár csak raspberry és hozzá hasonló boardok esetében telepíthető, így amint ez implementálva van nem tesztelhető asztali számítógép vagy laptoppal, mivel a modulokat nem tudjuk majd importálni/inicializálni.
+Személy szerint mi a BCM módot használjuk, a különböző borard címzések a kód pinjeinek átírását követelik.
+
+# PWM
+
+![](http://www.malnasuli.hu/wp-content/uploads/2018/08/pwm_pelda.png)
+
+A következő példában a pwm-el több állapotot váltunk egy képzeletbeli szervomotoron(, bár a működésben mi nem szervó motrot használunk, mivel a pontosság nem létszügség - a módszer azonos ).
+
+A pwm impulzusai alapján visszafogható a bridge nyitásának sűrűsége, ezzel a sebesség állítható.
+
+```python
+# micro-servo teszt-1 program
+# szükséges library-k importálása
+import RPi.GPIO as GPIO
+import time
+#GPIO számozás beállítása
+GPIO.setmode (GPIO.BOARD)
+#12-es tüske beállítása kimenetnek 
+GPIO.setup (12, GPIO.OUT)
+#PWM frekvencia beállít
+p = GPIO.PWM(12,50)
+#alaphelyzet
+p.start(0)
+dc1 = 7.5
+dc2 = 2.5
+dc3 = 12.5
+try:
+    while True:
+        p.ChangeDutyCycle(dc1) #90 fok
+        time.sleep(1)
+        p.ChangeDutyCycle(dc2) #0 fok
+        time.sleep(1)
+        p.ChangeDutyCycle(dc3) #180 fok
+        time.sleep(1)
+except KeyboardInterrupt:
+    p.stop()
+    GPIO.cleanup()
+```
+
+I2C kommunikáció 
+Az I2C egy 7 bites bus ez azt jelenti, hogy legfeljebb 127 szolgát(al ezközt/modult) tud címezni."
+
+![](https://image.jimcdn.com/app/cms/image/transf/dimension=729x10000:format=png/path/s9044904ce8b43c5c/image/ibbe801ea0e6b8ab5/version/1505721709/image.png)
+
+![](https://image.jimcdn.com/app/cms/image/transf/dimension=880x10000:format=png/path/s9044904ce8b43c5c/image/i9f339107a225d767/version/1505720863/image.png)
+
+A raspberry-n a i2cdetect parancsal térképezhetjük fel az ezközöket.
+
+![](https://i.imgur.com/GEpds2N.png)
+
 A gyro- illetve az iránytű szenzor i2c-n kommikál. Megtáplálásukhoz csatlakoztatnunk kell a VCC csatlakozásukat a raspberry 5V-os csatlakozójához, illetve a GND csatlakozójukat a raspberry valamely GND csatlakozójához.
 Továbbá a SDA, illetve az SCL csatalkozókat párhuzamosan kössük össze:
 
@@ -22,6 +87,7 @@ GND = GND
 GPIO_TRIGGER = 23 pin
 GPIO_ECHO = 24 pin
 ```
+
 ![](https://stevieb9.github.io/rpi-hcsr04/hcsr04.png)
 
 ![](http://www.malnasuli.hu/wp-content/uploads/2018/07/Interfacing-Raspberry-Pi-with-HC-SR04.jpg)
