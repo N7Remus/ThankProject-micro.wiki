@@ -168,3 +168,5 @@ A motor vezérlése egy L298N h bridge modul segítségével történik:
 ![](https://www.electronicshub.org/wp-content/uploads/2018/02/Raspberry-Pi-L298N-Motor-Driver-Module-Imterface-Circuit.jpg)
 
 ![](https://howtomechatronics.com/wp-content/uploads/2017/08/L298N-Block-Diagram-Current-Flow-How-It-Works.png)
+
+Hasznos ismeretek : http://www.mogi.bme.hu/letoltes/FINOMMECHANIKAI%20&%20M%C3%89R%C3%89STECHNIKAI%20T%C3%81RGYAK/AKTU%C3%81TORTECHNIKA/El%C5%91ad%C3%A1s%20seg%C3%A9dlet/seg%C3%A9dlet1.pdf
