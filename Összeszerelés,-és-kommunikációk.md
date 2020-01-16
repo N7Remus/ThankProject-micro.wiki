@@ -35,3 +35,10 @@ a mi esetünkben:
 Az előbbiekből látható, hogy a pontos távolságméréshez két érték precíz ismeretére van szükségünk:
 
 A hang terjedési sebessége az adott közegben és a kisugárzás és a vétel között eltelt pontos időre.
+
+
+A motor vezérlése egy L298N h bridge modul segítségével történik:
+
+![](https://www.electronicshub.org/wp-content/uploads/2018/02/Raspberry-Pi-L298N-Motor-Driver-Module-Imterface-Circuit.jpg)
+
+![](https://howtomechatronics.com/wp-content/uploads/2017/08/L298N-Block-Diagram-Current-Flow-How-It-Works.png)
