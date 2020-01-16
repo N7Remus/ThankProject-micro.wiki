@@ -27,11 +27,7 @@ Ennek lényege a tank mozgatása, főbb tulajdonságok amire érdemes figyelni:
 
 a raspberry 5 volton ~2A áramot vesz fel a gyári tápjával (10W)
 
-A vázunk 12v on működik. Ehhez egy külön tápegységet vásároltunk (12v 10000 mA max 6A, integrált töltésvezérlővel)
-
-LM2596 DC-DC step down modullal képesek vagyunk ellátni a raspberry-t.
-
-A tankot ellátjuk még egy további külső akkumulátorral is, mivel túl gyorsan merítették a motrok, illetve a vezérlő eggyütt.
+A vázunk 12v on működik. Ehhez egy külön tápegységet vásároltunk (12v 10000 mA max 6A, integrált töltésvezérlővel) LM2596 DC-DC step down modullal képesek vagyunk ellátni a raspberry-t. A tankot ellátjuk még egy további külső akkumulátorral is, mivel túl gyorsan merítették a motrok, illetve a vezérlő eggyütt.
 
 *  **Illesztő(k) - egy H-bridget használunk a motrok vezérlésére.**
 
@@ -49,3 +45,11 @@ A tankhoz mindenképp szükségünk volt egy iránytűre és egy gyro szenzorra,
 Távolságmérésre a hc-sr04 nevezetű szenzort használjuk, mivel ár-értékben egy kifejezetten jó válaszás.
 
 Hőmérsékletmérésre a DHT11- elnevezésű szenzort választottuk, ugyanakkor a DHT22 nagyobb precizitással működne.
+
+## Hardveres rész:
+
+
+## Szoftveres rész:
+
+
+## Telepítés :
