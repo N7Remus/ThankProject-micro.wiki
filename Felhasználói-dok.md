@@ -17,7 +17,7 @@ a banggood.com-oldaláról ez 12V on vesz fel max 3A-t motronként
 
 2 db dc motorral érkezett a ház.
 
-* Ennek lényege a tank mozgatása, főbb tulajdonságok amire érdemes figyelni:
+- Ennek lényege a tank mozgatása, főbb tulajdonságok amire érdemes figyelni:
 Méretek - elférnek e a szenzorok
 
 Alkatrész minőség - nem mindegy milyen motrokkal érkezik
