@@ -13,12 +13,13 @@ A DHT11 szenzor bekötése sem bonyolultabb a VCC  csatlakozóját csatlakoztass
 
 ![](https://iotdesignpro.com/sites/default/files/inline-images/Circuit-Diagram-for-Sending-DHT11-Sensor-Data-to-IBM-Watson-Cloud-Platform-using-Raspberry-Pi.png)
 
-A  hc-sr04 szenzor esetében : hc-sr04
-VCC-5v
-GND-GND
+A  hc-sr04 szenzor esetében
+```python
+VCC = 5v
+GND = GND
 GPIO_TRIGGER = 23 pin
 GPIO_ECHO = 24 pin
-
+```
 ![](https://stevieb9.github.io/rpi-hcsr04/hcsr04.png)
 
 ![](http://www.malnasuli.hu/wp-content/uploads/2018/07/Interfacing-Raspberry-Pi-with-HC-SR04.jpg)
@@ -30,3 +31,7 @@ A fentiek alapján a távolság a következő egyenlettel számíthatjuk ki:
 a mi esetünkben:
 
 ![](http://www.malnasuli.hu/wp-content/uploads/2018/07/keplet_s_tof.png)
+
+Az előbbiekből látható, hogy a pontos távolságméréshez két érték precíz ismeretére van szükségünk:
+
+A hang terjedési sebessége az adott közegben és a kisugárzás és a vétel között eltelt pontos időre.
