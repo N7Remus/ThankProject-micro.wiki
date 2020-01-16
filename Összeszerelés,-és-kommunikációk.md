@@ -170,3 +170,18 @@ A motor vezérlése egy L298N h bridge modul segítségével történik:
 ![](https://howtomechatronics.com/wp-content/uploads/2017/08/L298N-Block-Diagram-Current-Flow-How-It-Works.png)
 
 Hasznos ismeretek : http://www.mogi.bme.hu/letoltes/FINOMMECHANIKAI%20&%20M%C3%89R%C3%89STECHNIKAI%20T%C3%81RGYAK/AKTU%C3%81TORTECHNIKA/El%C5%91ad%C3%A1s%20seg%C3%A9dlet/seg%C3%A9dlet1.pdf
+
+
+A webes kommunikáció Flask modul segítségével történik.
+A Flask egy könnyű WSGI webalkalmazási keret. Úgy tervezték, hogy az indulás gyors és egyszerű legyen, lehetővé téve a komplex alkalmazások méretezését. A Werkzeug és a Jinja körüli egyszerű wrapperként/csomagolóként kezdődött, és a Python egyik legkedveltebb webalkalmazási keretévé vált.
+
+```python
+from flask import Flask, escape, request
+
+app = Flask(__name__)
+
+@app.route('/')  # itt definiáljuk az url erlérését 
+def hello(): # itt a hozzá tartózó funkciót
+    name = request.args.get("name", "World") # átveszünk egy paramétert 
+    return f'Hello, {escape(name)}!' # majd visszaadjuk
+```
