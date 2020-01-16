@@ -23,9 +23,7 @@ Ennek lényege a tank mozgatása, főbb tulajdonságok amire érdemes figyelni:
 
         Alkatrész minőség - nem mindegy milyen motrokkal érkezik
 
-* Tápegység(ek):
-
-a raspberry pi megtáplálásához fontos egy stabil tápegység.
+* Tápegység(ek) - a raspberry pi megtáplálásához fontos egy stabil tápegység.
 
 a raspberry 5 volton ~2A áramot vesz fel a gyári tápjával (10W)
 
@@ -35,8 +33,11 @@ LM2596 DC-DC step down modullal képesek vagyunk ellátni a raspberry-t.
 
 A tankot ellátjuk még egy további külső akkumulátorral is, mivel túl gyorsan merítették a motrok, illetve a vezérlő eggyütt.
 
-*  Illesztő(k):
+*  Illesztő(k) - egy H-bridget használunk a motrok vezérlésére.
 
-egy H-bridget használunk a motrok vezérlésére.
-                    Ennek lényege a pólusok megcserélése, illetve a pwm jel alapjáni vezérlés biztosítása.
-                    A dc motrok jellegzetessége hogy az irányuk vátoztatható a pólusok megcserélésével.
+Ennek lényege a pólusok megcserélése, illetve a pwm jel alapjáni vezérlés biztosítása.
+
+A dc motrok jellegzetessége hogy az irányuk vátoztatható a pólusok megcserélésével.
+
+* Szenzorok - A tank mostmár tudna mozogni van vezérlője, tápja, és egy váza motorral amihez van illesztőnk.
+
