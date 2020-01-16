@@ -144,17 +144,18 @@ threading
 
 * argparse
 
- pip3 install argparse
+pip3 install argparse
 
 * imutils
 
- pip3 install imgutils
+pip3 install imgutils
 
 * cv2
 
-  pip3 install opencv-contrib-python
+pip3 install opencv-contrib-python
 
 * Adafruit_DHT
+
 git clone [https://github.com/adafruit/Adafruit_Python_DHT.git](https://github.com/adafruit/Adafruit_Python_DHT.git)
 cd Adafruit_Python_DHT
 sudo apt-get install build-essential python-dev
