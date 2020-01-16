@@ -91,3 +91,22 @@ wget [https://github.com/N7Remus/ThankProject-micro/archive/master.zip](//github
 vagy a
 git clone [https://github.com/N7Remus/ThankProject-micro](//github.com/N7Remus/ThankProject-micro)
 parancsal tehetjük meg.
+
+* wget várt eredmény :
+```python
+--2020-01-11 18:34:58--  https://github.com/N7Remus/ThankProject-micro/archive/master.zip
+github.com (github.com) feloldása… 140.82.118.4
+Csatlakozás a következőhöz: github.com (github.com)[140.82.118.4]:443… kapcsolódva.
+HTTP kérés elküldve, várakozás válaszra… 302 Found
+Hely: https://codeload.github.com/N7Remus/ThankProject-micro/zip/master [következik]
+--2020-01-11 18:34:58--  https://codeload.github.com/N7Remus/ThankProject-micro/zip/master
+codeload.github.com (codeload.github.com) feloldása… 192.30.253.120
+Csatlakozás a következőhöz: codeload.github.com (codeload.github.com)[192.30.253.120]:443… kapcsolódva.
+HTTP kérés elküldve, várakozás válaszra… 200 OK
+Hossz: nincs megadva [application/zip]
+Mentés ide: „master.zip”
+
+master.zip              [  <=>               ]  51,97K   168KB/s    idő 0,3s
+
+2020-01-11 18:34:59 (168 KB/s) -- „master.zip” mentve [53214]
+```
