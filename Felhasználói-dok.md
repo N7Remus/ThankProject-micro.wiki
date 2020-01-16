@@ -22,3 +22,15 @@ Ennek lényege a tank mozgatása, főbb tulajdonságok amire érdemes figyelni:
         Méretek - elférnek e a szenzorok
 
         Alkatrész minőség - nem mindegy milyen motrokkal érkezik
+
+* Tápegység(ek):
+
+a raspberry pi megtáplálásához fontos egy stabil tápegység.
+
+a raspberry 5 volton ~2A áramot vesz fel a gyári tápjával (10W)
+
+A vázunk 12v on működik. Ehhez egy külön tápegységet vásároltunk (12v 10000 mA max 6A, integrált töltésvezérlővel)
+
+LM2596 DC-DC step down modullal képesek vagyunk ellátni a raspberry-t.
+
+A tankot ellátjuk még egy további külső akkumulátorral is, mivel túl gyorsan merítették a motrok, illetve a vezérlő eggyütt.
