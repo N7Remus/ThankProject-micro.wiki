@@ -20,7 +20,7 @@ Raspberry pi (mi 3 b modelt választottunk, de a kód minimális átalakítássa
 
 # Váz, illetve a motrok : 
 
-Ennek az elemnek a lényege a tank mozgatása.
+Ennek az elemnek a lényege a tank mozgatása, illetve a rá épülő komponensek elhelyezése és rögzítése.
 A tank vázának egy **"3V-9V DIY Shock Absorbed Smart Robot Tank Chassis Car Kit"**-et használtunk.
 Ennek főbb specifikációi, melyek alapján választottuk:
 *	Ár-érték arány
@@ -28,6 +28,12 @@ Ennek főbb specifikációi, melyek alapján választottuk:
 *	2 db dc motorral szerelt
 *	A váz összeszerelve érkezett meg
 *	Épp volt egy kéznél
+Fontos kiemelni azonban, ahogyan az a képen is látható,hogy a tank váza gyári állapotát tekintve nyitott "tetővel" érkezik. Ez felveti a benne lévő komponensek sérülésének a lehetőségét, illetve ilyen módon lényegesen kevesebb
+hellyel rendelkezünk az alkatrészek és a szenzorok számára. Éppen ezért úgy véltük hogy a legjobb megoldás az lenne,
+ha a tank vázának tetejét lefednénk egy méretre vágott (mi esetünkben víztiszta) műanyag plexi lemezzel.
+Ilyen módon tehát részben védjük a belső alkatrészeket az esetleges külső behatásoktól, illetve nem utolsó
+sorban, így már a tank vázának tetejére is képesek vagyunk komponenseket elhelyezni. Példának okáért, többek között
+itt kapott helyet a két akkumulátor, illetve maga a raspberry pi is.
 ![](https://imgaz2.staticbg.com/thumb/large/oaupload/banggood/images/F5/F9/8d2e3ea0-e572-4ccf-947e-07791e2efa3d.jpg)
 
 
