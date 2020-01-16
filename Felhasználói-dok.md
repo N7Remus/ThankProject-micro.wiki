@@ -53,3 +53,41 @@ Hőmérsékletmérésre a DHT11- elnevezésű szenzort választottuk, ugyanakkor
 
 
 ## Telepítés :
+
+A raspberry pi-ok álalában kitekben vásárolhatóak, ahol kapunk az ezközhöz egy micro SD kártyát, mejre a Rasbian, vagy a NOOBS operációs rendszer ki van írva.
+A Raspbian nem más, mint egy Raspberry-re fejlesztett operációs rendszer. (A NOOBS egy raspbian rendszer előre telepített programokkal)
+
+Amennyiben nem kaptunk volna előre írt sd kártyát készíthetünk magunk is.
+Kezdjük a letöltéssel https://www.raspberrypi.org/downloads/ oldalon találhatjuk a letölthető fileokat.
+A letöltött fileokat ki kell csomagolnunk, mielött használhatnánk.
+
+7-Zip (Windows)
+
+The Unarchiver (Mac)
+
+Unzip (Linux)
+
+Az így letölttt fileokat ki kell írni egy sd kártyára (Lehetőleg a Class 10 -es vagy jobb besorolású kártyára, legalább 8GB kapacitással).
+
+A kártyát az sdcardformater programmal tudjuk leformázni : (Figyelem elveszik minden adat az SD kártyáról!)
+
+[https://www.sdcard.org/downloads/formatter/](https://www.sdcard.org/downloads/formatter/)
+
+balenaEtcher programmal kiiíjuk a fájlokat a kártyára.
+Miután véztünk a microSD-t behelyezzük a raspberry pi ba.
+
+Ezután szügségünk lesz egy monitorra, és egy billenytűzetre hogy beállítsuk a hálózatot a raspberry-n.
+
+miután van hálózatunk le kell töltenünk a git repó tartalmát, ezt legegyszerűbben egy terminálból vitelezhetjük:
+Ctrl + alt + t billenytűkombinációval vagy a terminál ikonra kattintva tetjük meg.
+
+sudo raspi-config   segítségével beállíthatjuk a rendszerbeállításokat.
+
+be tudjuk állítani a hálózatot.
+bővítsük ki a filerendszer méretét.
+az interface beállításokba kapcsoljuk be az i2c kommunikációt.
+
+wget https:[//github.com/N7Remus/ThankProject-micro/archive/master.zip](//github.com/N7Remus/ThankProject-micro/archive/master.zip)
+vagy a
+git clone https:[//github.com/N7Remus/ThankProject-micro](//github.com/N7Remus/ThankProject-micro)
+parancsal tehetjük meg.
