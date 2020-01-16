@@ -133,3 +133,29 @@ datetime
 os
 
 threading
+
+* Telepítsük a pip3 csomagot, mivel a modulokat ezzel fogjuk telepíteni
+
+ sudo apt install python3-pip
+
+* flask
+
+ sudo pip3 install flask
+
+* argparse
+
+ pip3 install argparse
+
+* imutils
+
+ pip3 install imgutils
+
+* cv2
+
+  pip3 install opencv-contrib-python
+
+* Adafruit_DHT
+git clone [https://github.com/adafruit/Adafruit_Python_DHT.git](https://github.com/adafruit/Adafruit_Python_DHT.git)
+cd Adafruit_Python_DHT
+sudo apt-get install build-essential python-dev
+sudo python3 setup.py install
