@@ -136,8 +136,9 @@ threading
 
 * Telepítsük a pip3 csomagot, mivel a modulokat ezzel fogjuk telepíteni
 
- sudo apt install python3-pip
-
+ ```bash
+sudo apt install python3-pip
+```
 * flask
 
  sudo pip3 install flask
