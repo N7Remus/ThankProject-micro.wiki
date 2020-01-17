@@ -164,12 +164,14 @@ sudo apt-get install build-essential python-dev
 
 sudo python3 setup.py install
 
-1. Nyiassa meg a [hivatalos BusterOS letöltő weboldalt](https://www.raspberrypi.org/downloads/raspbian/) majd kezdje meg
-a letöltést. Javasoljuk a **“Raspbian Buster with Desktop and recommended software”** letöltését.
-![](https://www.pyimagesearch.com/wp-content/uploads/2019/09/install_opencv4_buster_download_os.jpg)
+1. Nyiassa meg a [hivatalos Raspbian weboldalt](https://www.raspberrypi.org/downloads/) majd kezdje meg
+a letöltést.
 
-2. Töltse le a [ Balena Etcher](https://www.balena.io/etcher/) szoftvert a memóriakártya felasheléséhez. Minden ismertebb
+2. Töltse le a [ Balena Etcher](https://www.balena.io/etcher/) szoftvert a memóriakártya flasheléséhez. Minden ismertebb
 operációs rendszeren működik.
 
-3. Use Etcher to flash BusterOS to your memory card
+3. Használja az Etchert az operációs rendszer memóriakártyára történő telepítéséhez.
 ![](https://www.pyimagesearch.com/wp-content/uploads/2019/09/install_opencv4_buster_etcher.jpg)
+
+A telepítésnek néhány percen belül be kell fejeződnie. Ezután helyezze be a memóriakártyát a Raspberrybe, majd bootoljon
+a memóriakártyáról.
