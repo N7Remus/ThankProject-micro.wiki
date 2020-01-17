@@ -69,7 +69,9 @@ A raspberry-n a i2cdetect parancsal térképezhetjük fel az ezközöket.
 
 ![](https://i.imgur.com/GEpds2N.png)
 
-# A gyro- illetve az iránytű szenzor i2c-n kommikál. Megtáplálásukhoz csatlakoztatnunk kell a VCC csatlakozásukat a raspberry 5V-os csatlakozójához, illetve a GND csatlakozójukat a raspberry valamely GND csatlakozójához.
+# Gyro
+
+A gyro- illetve az iránytű szenzor i2c-n kommikál. Megtáplálásukhoz csatlakoztatnunk kell a VCC csatlakozásukat a raspberry 5V-os csatlakozójához, illetve a GND csatlakozójukat a raspberry valamely GND csatlakozójához.
 Továbbá a SDA, illetve az SCL csatalkozókat párhuzamosan kössük össze:
 
 ![](http://www.raspberrypirobotics.com/wp-content/uploads/2018/01/Raspberry-pi-I2C-pins-600x349.png)
