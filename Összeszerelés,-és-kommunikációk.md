@@ -23,7 +23,8 @@ Személy szerint mi a BCM módot használjuk, a különböző borard címzések 
 
 ![](http://www.malnasuli.hu/wp-content/uploads/2018/08/pwm_pelda.png)
 
-A következő példában a pwm-el több állapotot váltunk egy képzeletbeli szervomotoron(, bár a működésben mi nem szervó motrot használunk, mivel a pontosság nem létszügség - a módszer azonos ).
+
+A következő példában a pwm-mel több állapotot váltunk egy képzeletbeli szervomotoron (bár a működésben mi nem szervomotort használunk, mivel a pontosság nem szempont, de a módszer azonos).
 
 A pwm impulzusai alapján visszafogható a bridge nyitásának sűrűsége, ezzel a sebesség állítható.
 
@@ -56,8 +57,9 @@ except KeyboardInterrupt:
     GPIO.cleanup()
 ```
 
-I2C kommunikáció 
-Az I2C egy 7 bites bus ez azt jelenti, hogy legfeljebb 127 szolgát(al ezközt/modult) tud címezni."
+# I2C kommunikáció 
+
+I2C kommunikáció: az I2C egy 7 bites bus, ez azt jelenti, hogy legfeljebb 127 eszközt/modult tud címezni.
 
 ![](https://image.jimcdn.com/app/cms/image/transf/dimension=729x10000:format=png/path/s9044904ce8b43c5c/image/ibbe801ea0e6b8ab5/version/1505721709/image.png)
 
@@ -67,7 +69,7 @@ A raspberry-n a i2cdetect parancsal térképezhetjük fel az ezközöket.
 
 ![](https://i.imgur.com/GEpds2N.png)
 
-A gyro- illetve az iránytű szenzor i2c-n kommikál. Megtáplálásukhoz csatlakoztatnunk kell a VCC csatlakozásukat a raspberry 5V-os csatlakozójához, illetve a GND csatlakozójukat a raspberry valamely GND csatlakozójához.
+# A gyro- illetve az iránytű szenzor i2c-n kommikál. Megtáplálásukhoz csatlakoztatnunk kell a VCC csatlakozásukat a raspberry 5V-os csatlakozójához, illetve a GND csatlakozójukat a raspberry valamely GND csatlakozójához.
 Továbbá a SDA, illetve az SCL csatalkozókat párhuzamosan kössük össze:
 
 ![](http://www.raspberrypirobotics.com/wp-content/uploads/2018/01/Raspberry-pi-I2C-pins-600x349.png)
