@@ -269,6 +269,7 @@ A motor vezérlése egy L298N h bridge modul segítségével történik:
 
 Hasznos ismeretek : http://www.mogi.bme.hu/letoltes/FINOMMECHANIKAI%20&%20M%C3%89R%C3%89STECHNIKAI%20T%C3%81RGYAK/AKTU%C3%81TORTECHNIKA/El%C5%91ad%C3%A1s%20seg%C3%A9dlet/seg%C3%A9dlet1.pdf
 
+# Flask
 
 A webes kommunikáció Flask modul segítségével történik.
 A Flask egy könnyű WSGI webalkalmazási keret. Úgy tervezték, hogy az indulás gyors és egyszerű legyen, lehetővé téve a komplex alkalmazások méretezését. A Werkzeug és a Jinja körüli egyszerű wrapperként/csomagolóként kezdődött, és a Python egyik legkedveltebb webalkalmazási keretévé vált.
@@ -283,3 +284,28 @@ def hello(): # itt a hozzá tartózó funkciót
     name = request.args.get("name", "World") # átveszünk egy paramétert 
     return f'Hello, {escape(name)}!' # majd visszaadjuk
 ```
+
+# Párhuzamosítás 
+
+```python
+class mySensors(threading.Thread):
+    def __init__(self):
+        threading.Thread.__init__(self)
+        self.board = 1
+
+    def run(self):
+        while True:
+            distance() # függvényhívás a távolság meghatározás miatt
+            gyro() # gyro adatok frissítése
+            time.sleep(1)
+            DHT11_read() # hőmérséklet
+            time.sleep(1)
+        pass
+
+
+sensors = mySensors()
+sensors.start()
+
+```
+
+A párhuzamosítás a Flask modul mellett szügséges, mivel a szenzorok olvasásának lefutási ideje belassítaná, illetve használhatatlanná tenné a webes kiszolgálást.
