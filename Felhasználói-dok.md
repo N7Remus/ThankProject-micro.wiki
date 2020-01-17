@@ -163,3 +163,6 @@ cd Adafruit_Python_DHT
 sudo apt-get install build-essential python-dev
 
 sudo python3 setup.py install
+
+1. Nyiassa meg a [hivatalos BusterOS letöltő weboldalt](https://www.raspberrypi.org/downloads/raspbian/) majd kezdje meg
+a letöltést. Javasoljuk a **“Raspbian Buster with Desktop and recommended software”** letöltését.
