@@ -164,8 +164,9 @@ sudo apt-get install build-essential python-dev
 
 sudo python3 setup.py install
 
-1. Nyiassa meg a [hivatalos Raspbian weboldalt](https://www.raspberrypi.org/downloads/) majd kezdje meg
-a letöltést.
+1. Nyiassa meg a [hivatalos BusterOS weboldalt](https://www.raspberrypi.org/downloads/raspbian/) majd kezdje meg
+a letöltést. Javasoljuk a **“Raspbian Buster with Desktop and recommended software”** verzió letöltését.
+![](https://www.pyimagesearch.com/wp-content/uploads/2019/09/install_opencv4_buster_download_os.jpg)
 
 2. Töltse le a [ Balena Etcher](https://www.balena.io/etcher/) szoftvert a memóriakártya flasheléséhez. Minden ismertebb
 operációs rendszeren működik.
