@@ -47,7 +47,7 @@ Távolságmérésre a hc-sr04 nevezetű szenzort használjuk, mivel ár-értékb
 Hőmérsékletmérésre a DHT11- elnevezésű szenzort választottuk, ugyanakkor a DHT22 nagyobb precizitással működne.
 
 ## Hardveres rész:
-#### Váz és motorok
+### Váz és motorok
 
 A tank vázát mi az alábbi linkről szereztük be, melyet [ide kattintva](https://www.banggood.com/3V-9V-DIY-Shock-Absorbed-Smart-Robot-Tank-Chassis-Car-Kit-With-260-Motor-p-1155264.html?akmClientCountry=HU&rmmds=myorder&cur_warehouse=CN) lehet
 megtekinteni. A vázban gyárilag beépítésre került a két 260-as motor amely hajtja a szerkezezetünket. Felhívjuk amúgy a figyelmet arra, hogy ez a szett nem tartalmaz akkumulátort, tehát azt utólag kell beszereznünk hozzá. Viszont amennyiben igény van rá, ez a modell rendelhető zöld helyett sárga színű kerekekkel is ugyan ebben az árban. A tank paraméter szerint a következő tulajdonságokkal rendelkezik:
@@ -56,6 +56,13 @@ megtekinteni. A vázban gyárilag beépítésre került a két 260-as motor amel
 * kerék szélessége: 2.3cm
 * méretek: 30cm*15cm*7.6cm
 
+### Kamera
+A tankot egy Logitech QuickCam C500-as típusú webkamerával is elláttuk, hogy 
+a tank kezelője könnyebben és nagyobb távolságból is hatékonyan tudja irányítani az eszközt.
+A kamera nem képes sem digitális, sem pedig optikai zoomra, azonban beépített mikrofonnal 
+rendelkezik, így akár a tank irányítása alatt könnyebben oda tudunk figyelni a környezetére.
+A kamera maximális **képfrissítése 30fps**, felbontása pedig **1,3 megapixel** azaz
+egészen pontosan **1280 x 1024-es videófelbontásra** képes. Sajnos ez a kamera típus jelenleg kereskedelmi forgalomban már nem kapható, azonban a teljesség kedvéért a kameráról készült kép illetve a technikai paraméterek megtalálhatóak az [alábbi linkre kattintva.](https://www.arukereso.hu/webkamera-c3113/logitech/quickcam-c500-p38564465/)
 
 ## Telepítés :
 
