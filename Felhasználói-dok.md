@@ -73,6 +73,10 @@ Az általunk használt 8000 mAh-val rendelkező akkumulátor a következő linke
 * Kimeneti feszültség: 10.8 - 12.6 DC
 * Várható élettartam: több mint 500 töltés
 
+### Illesztők
+
+Az általunk kiválasztott illesztő ezen a linken [érhető el.](https://www.banggood.com/Wholesale-L298N-Dual-H-Bridge-Stepper-Motor-Driver-Board-p-42826.html?akmClientCountry=HU&rmmds=search&cur_warehouse=CN) 
+
 ## Telepítés :
 
 A raspberry pi-ok álalában kitekben vásárolhatóak, ahol kapunk az ezközhöz egy micro SD kártyát, mejre a Rasbian, vagy a NOOBS operációs rendszer ki van írva.
