@@ -47,7 +47,7 @@ Távolságmérésre a hc-sr04 nevezetű szenzort használjuk, mivel ár-értékb
 Hőmérsékletmérésre a DHT11- elnevezésű szenzort választottuk, ugyanakkor a DHT22 nagyobb precizitással működne.
 
 ## Hardveres rész:
-### Váz és motorok
+#### Váz és motorok
 
 A tank vázát mi az alábbi linkről szereztük be, melyet [ide kattintva](https://www.banggood.com/3V-9V-DIY-Shock-Absorbed-Smart-Robot-Tank-Chassis-Car-Kit-With-260-Motor-p-1155264.html?akmClientCountry=HU&rmmds=myorder&cur_warehouse=CN) lehet
 megtekinteni. A vázban gyárilag beépítésre került a két 260-as motor amely hajtja a szerkezezetünket. Felhívjuk amúgy a figyelmet arra, hogy ez a szett nem tartalmaz akkumulátort, tehát azt utólag kell beszereznünk hozzá. Viszont amennyiben igény van rá, ez a modell rendelhető zöld helyett sárga színű kerekekkel is ugyan ebben az árban. A tank paraméter szerint a következő tulajdonságokkal rendelkezik:
