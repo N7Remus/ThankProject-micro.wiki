@@ -1,3 +1,33 @@
+```python
+
+# képmanipuláló modulok
+from imutils.video import VideoStream
+import imutils
+import cv2
+# webszerver
+from flask import Response
+from flask import Flask
+from flask import render_template
+from flask import request
+# paraméterek, illesztőkhöz való modulok
+import threading
+import argparse
+import datetime
+import math
+import time
+import os.path
+import Adafruit_DHT
+import datetime
+# levélküldő modulok
+import smtplib, ssl
+import configparser
+from email.mime.text import MIMEText
+from email.mime.image import MIMEImage
+from email.mime.multipart import MIMEMultipart
+```
+### A **Fejlesztéshez:**
+
+Modulok telepítése 
 
 * Telepítsük a pip3 csomagot, mivel a modulokat ezzel fogjuk telepíteni
 
@@ -33,19 +63,16 @@ sudo apt-get install build-essential python-dev
 
 sudo python3 setup.py install
 ```
-1. Nyiassa meg a [hivatalos BusterOS weboldalt](https://www.raspberrypi.org/downloads/raspbian/) majd kezdje meg
-a letöltést. Javasoljuk a **“Raspbian Buster with Desktop and recommended software”** verzió letöltését.
-![](https://www.pyimagesearch.com/wp-content/uploads/2019/09/install_opencv4_buster_download_os.jpg)
 
-2. Töltse le a [ Balena Etcher](https://www.balena.io/etcher/) szoftvert a memóriakártya flasheléséhez. Minden ismertebb
-operációs rendszeren működik.
+# Hálózat konfigurálás 
 
-3. Használja az Etchert az operációs rendszer memóriakártyára történő telepítéséhez.
-![](https://www.pyimagesearch.com/wp-content/uploads/2019/09/install_opencv4_buster_etcher.jpg)
+Terminálból való telepítés:
 
-A telepítésnek néhány percen belül be kell fejeződnie. Ezután helyezze be a memóriakártyát a Raspberrybe, majd bootoljon
-a memóriakártyáról.
+* A **raspi-config** a raspberry pi operációs rendszerének egy előre telepített terminálból futtatható parancsa.
 
+```bash 
+sudo raspi-config
+```
 
 Az i2c kommunikációhoz kapcsoljuk be az interface-t
 
@@ -66,6 +93,7 @@ Majd állítsuk be a wifi hálózatot is.
 
 ![](https://scontent.fbud4-1.fna.fbcdn.net/v/t1.15752-9/83057895_507978330072767_1729026259956006912_n.png?_nc_cat=107&_nc_oc=AQnkXrzSB0cN5YAd4Ao3EllSwxreGi72QeOJmjdhpWXIvA2vWv35BFY39FswOBPaAB8&_nc_ht=scontent.fbud4-1.fna&oh=29204dcd9f7b8cf5e07504fb2e22e64b&oe=5E9FEB4F)
 
+### fontos hogy a hálózat erőssége nagyban befolyásolja a válaszidőt!!!
 Ha ezek a lépések megtörténtek töltsük le a git repó-t:
 
 ```bash
@@ -100,4 +128,57 @@ def index(): # definiálunk hozzá egy függvényt, amely ezt a kérést kiszolg
     # visszaadja a render sablont           //new
     return render_template("index.html") # válaszolunk a kérésre a flask modul valamely beépített függvényével.
 ```
+
+* a saved data könyvtár logokat tárol a futás közben lementett értékekről
+* a template könyvtár html fileokat szolgál, amiket a felhasználó megtekinthet és használhat
+* a főkönyvtárban (v4.1) találhatóak .js kiterjesztésű fileok, melyeket a böngésző lekér a html oldalakhoz 
+
+Ha bővíteni szeretnénk akkor ide helyezzüka fileokat, a script .js .css és .html kiterjesztésű fileokat enged megnyitni.
+
+* a config.ini a főbb beállításokat tartalmazza
+```python
+[EMAIL]
+Email_user = tankdatatest@gmail.com
+Email_password = passwd
+```
+
+Ezeket az értékeket a configprase modullal vesszük át a későbbiekben.
+
+* a tank.py a program szíve, ebbe van a webszerver és az összes függvényhívás is.
+
+A tank.py argumentumokat vár, melyeket az argprase modullal veszünk át.
+
+* -i ipcím, amin a script figyel pl : -i 0.0.0.0
+* -o port, amin a webszerver figyel pl : -o 9000
+
+Ebben a fileban megtalálható az összes szenzor kódja.
+példák:
+
+distance() függvény, amely meghívja a HC-SR04 modul kódját majd frissíti a dist globális változót.
+
+angle() függvény amely frissíti a szöget, ez a heading_angle változót frissíti.
+
+Ezek a függvények a threading modul segítségével párhuzamosan futnak a szerverrel, ezzel is csökkentve a válaszidőt.
+
+Ezek tipikus elvevezése a mySensor... class lett, melynek run fügvényébe vannak meghívva.
+```python
+class mySensors(threading.Thread):
+    def __init__(self):
+        threading.Thread.__init__(self)
+        self.board = 1
+
+    def run(self):
+        while True:
+            distance()
+            time.sleep(1)
+            save_data("distance", dist)
+        pass
+sensors = mySensors()
+
+sensors.start()
+```
+
+A fő thread a flask modulban fut - ez **app** néven fut
+
+
 
