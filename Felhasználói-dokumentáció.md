@@ -165,23 +165,26 @@ threading
 sudo apt install python3-pip
 ```
 * flask
-
+```bash
  sudo pip3 install flask
-
+```
 * argparse
-
+```bash
 pip3 install argparse
 
+```
 * imutils
-
+```bash
 pip3 install imgutils
 
+```
 * cv2
-
+```bash
 pip3 install opencv-contrib-python
 
+```
 * Adafruit_DHT
-
+```bash
 git clone [https://github.com/adafruit/Adafruit_Python_DHT.git](https://github.com/adafruit/Adafruit_Python_DHT.git)
 
 cd Adafruit_Python_DHT
@@ -189,7 +192,7 @@ cd Adafruit_Python_DHT
 sudo apt-get install build-essential python-dev
 
 sudo python3 setup.py install
-
+```
 1. Nyiassa meg a [hivatalos BusterOS weboldalt](https://www.raspberrypi.org/downloads/raspbian/) majd kezdje meg
 a letöltést. Javasoljuk a **“Raspbian Buster with Desktop and recommended software”** verzió letöltését.
 ![](https://www.pyimagesearch.com/wp-content/uploads/2019/09/install_opencv4_buster_download_os.jpg)
