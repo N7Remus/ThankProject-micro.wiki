@@ -113,12 +113,14 @@ bővítsük ki a filerendszer méretét.
 az interface beállításokba kapcsoljuk be az i2c kommunikációt.
 
 wget [https://github.com/N7Remus/ThankProject-micro/archive/master.zip](//github.com/N7Remus/ThankProject-micro/archive/master.zip)
+
 vagy a
+
 git clone [https://github.com/N7Remus/ThankProject-micro](//github.com/N7Remus/ThankProject-micro)
 parancsal tehetjük meg.
 
 * wget várt eredmény :
-```python
+```bash
 --2020-01-11 18:34:58--  https://github.com/N7Remus/ThankProject-micro/archive/master.zip
 github.com (github.com) feloldása… 140.82.118.4
 Csatlakozás a következőhöz: github.com (github.com)[140.82.118.4]:443… kapcsolódva.
@@ -134,8 +136,9 @@ Mentés ide: „master.zip”
 master.zip              [  <=>               ]  51,97K   168KB/s    idő 0,3s
 
 2020-01-11 18:34:59 (168 KB/s) -- „master.zip” mentve [53214]
-
+```
 git parancs eredménye:
+```bash
 Cloning into 'ThankProject-micro'...
 remote: Enumerating objects: 193, done.
 remote: Counting objects: 100% (193/193), done.
@@ -205,3 +208,54 @@ operációs rendszeren működik.
 
 A telepítésnek néhány percen belül be kell fejeződnie. Ezután helyezze be a memóriakártyát a Raspberrybe, majd bootoljon
 a memóriakártyáról.
+
+
+Az i2c kommunikációhoz kapcsoljuk be az interface-t
+
+![](https://scontent.fbud4-1.fna.fbcdn.net/v/t1.15752-9/83821452_2628383330729446_3183241721832013824_n.png?_nc_cat=100&_nc_oc=AQkpZwIq4ipmWHjJvu44zK3Yx9Nz2KBwuLKIBlu1X_UKhIsHR0WulaQNoY86-OF_YXA&_nc_ht=scontent.fbud4-1.fna&oh=b223324d5a39d6ae5a59c219e6eb745b&oe=5EA42E1B)
+
+![](https://scontent.fbud4-1.fna.fbcdn.net/v/t1.15752-9/82827884_168636467787524_7258037449366962176_n.png?_nc_cat=101&_nc_oc=AQmOz_b83ts8UYoTRFWwK2sPEROAXMWysPiuaPqmwq_7zQGfbj-RvB1n2_RcQo674t0&_nc_ht=scontent.fbud4-1.fna&oh=17394b396b0a935479427025acabbd67&oe=5ED29ABA)
+
+![](https://scontent.fbud4-1.fna.fbcdn.net/v/t1.15752-9/82376166_1463467777142152_1318185622749315072_n.png?_nc_cat=104&_nc_oc=AQnjwbvJ7wi69XBEelBeV1U5dRV9LrXaD-TU-a1uPaXpRheXuHzeCM1r-V5WC_fe80Q&_nc_ht=scontent.fbud4-1.fna&oh=813ee8b566efb38ed49c27ed997454eb&oe=5E9605D7)
+
+Majd állítsuk be a wifi hálózatot is.
+
+![](https://scontent.fbud4-1.fna.fbcdn.net/v/t1.15752-9/82778678_937919136603412_8700118413156024320_n.png?_nc_cat=105&_nc_oc=AQmuuXyJakAnnm2QmZoyqq8EdINcspylJQbAMQ1FIPEY_svec5I0SljM2bExyp4Tlms&_nc_ht=scontent.fbud4-1.fna&oh=09989be24e7eb59d43ecbbcbdee7e7b0&oe=5E9342F1)
+
+* SSID - a wifi hálozat neve
+* Password - a  wifi hálózat jelszava
+
+![](https://scontent.fbud4-1.fna.fbcdn.net/v/t1.15752-9/82207399_181662729866779_7086605844086784_n.png?_nc_cat=107&_nc_oc=AQmP4Vz2kKErNr8M0Ig_Oo_riBNe1pN0T6HuatMMkFxj6GISCIywkAjFlQ63nZqZayk&_nc_ht=scontent.fbud4-1.fna&oh=16113e3c8ae56e982733c3c35ad25e84&oe=5EA13B61)
+
+![](https://scontent.fbud4-1.fna.fbcdn.net/v/t1.15752-9/83057895_507978330072767_1729026259956006912_n.png?_nc_cat=107&_nc_oc=AQnkXrzSB0cN5YAd4Ao3EllSwxreGi72QeOJmjdhpWXIvA2vWv35BFY39FswOBPaAB8&_nc_ht=scontent.fbud4-1.fna&oh=29204dcd9f7b8cf5e07504fb2e22e64b&oe=5E9FEB4F)
+
+Miután végeztünk a hálózat beállításával váltsunk vissza a fő git könyvtárba.
+
+A v4.1 könyvtába található a tank.py, melyet adminisztrátorként/rootként kell futtatnunk.
+
+```bash
+cd gitkonyvtartneve/v4.1/
+sudo python3 tank.py -i 0.0.0.0 -o 9000
+```
+
+Ha minden igaz azt kell látnunk, hogy elindult a flask modul.
+
+Ezt követően egy böngészővel navigáljuk a raspberry ip címére :
+
+* http://raspberrypi.local:9000/
+
+amennyiben nem működik a névfeloldás lokálisan az ipcímet kell megadnunk:
+ 
+* http://192.168.1.234:9000/ (ez csak egy példa cím!)
+
+A következő weboldalt fogjuk látni:
+
+![](https://scontent.fbud4-1.fna.fbcdn.net/v/t1.15752-9/82822818_1037263673320616_1522906518813409280_n.png?_nc_cat=102&_nc_oc=AQnE1BUoCZ3HxKJ5JHQrE4maEx6PRICiiVF9s300AGcjh_adWQjDqo_7t4RpqRGWilg&_nc_ht=scontent.fbud4-1.fna&oh=7a2909cc7914629058da071d091e9ee4&oe=5ED58421)
+
+* **irányítás oldal** - itt a kijelzőt megérintve vagy kattintva feltűnik egy vitrtuális joystick, amivel vezérelhetjük a tankot (csak akkor jelennek meg és frissülnek a statisztikák, ha épp vezéreljük a tankot)
+
+![](https://scontent.fbud4-1.fna.fbcdn.net/v/t1.15752-9/82542864_148159303296208_5910044465820598272_n.png?_nc_cat=107&_nc_oc=AQmOM9zQ0VxU1HF7hk-fnhBjwsHvKvNhioqa22OuKrI0xsgq_iY4t-RPj9SJGVl1Vjg&_nc_ht=scontent.fbud4-1.fna&oh=64f556a9df71b2b3c5ecf7b876269c28&oe=5ECE4990)
+
+* **statisztika oldal** - itt megtekinthetjük a futó statisztikákat. (az alsó két gombbal emailt küldhetünk magunknak, ehhez az adatokat módosítanunk kell a config.ini fileban -> kulcs = érték)
+
+![](https://scontent.fbud4-1.fna.fbcdn.net/v/t1.15752-9/82485406_1437645623070639_6984662484623818752_n.png?_nc_cat=100&_nc_oc=AQnmiQkjgt1lxAGUHyHckllnPu_GmcWhd44VA_6s7sEpYIA68eLSZGLxppIsbZPja48&_nc_ht=scontent.fbud4-1.fna&oh=c07f716eb9db4ba058b8e4888f17b725&oe=5E9A0E24)
