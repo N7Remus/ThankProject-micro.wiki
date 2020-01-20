@@ -1,3 +1,5 @@
+![](https://scontent.fbud7-1.fna.fbcdn.net/v/t1.15752-9/82432396_2683320295117811_1682258743321952256_n.jpg?_nc_cat=101&_nc_oc=AQmcthV6KCQKb2QyCTu6k8IEz0voihrXNTzyjL0RvogyhrypU2r_TjK78ieMNe-AmqU&_nc_ht=scontent.fbud7-1.fna&oh=9b7269b00254655ba8578891089e79e2&oe=5E9ED3FE)
+
 ```python
 
 # képmanipuláló modulok
