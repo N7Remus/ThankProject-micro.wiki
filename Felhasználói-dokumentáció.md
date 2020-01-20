@@ -256,6 +256,11 @@ A következő weboldalt fogjuk látni:
 
 ![](https://scontent.fbud4-1.fna.fbcdn.net/v/t1.15752-9/82542864_148159303296208_5910044465820598272_n.png?_nc_cat=107&_nc_oc=AQmOM9zQ0VxU1HF7hk-fnhBjwsHvKvNhioqa22OuKrI0xsgq_iY4t-RPj9SJGVl1Vjg&_nc_ht=scontent.fbud4-1.fna&oh=64f556a9df71b2b3c5ecf7b876269c28&oe=5ECE4990)
 
+* **irányítás oldal kamera nélkül**
+
+![](https://scontent.fbud7-2.fna.fbcdn.net/v/t1.15752-9/83686673_485456669020146_5965536641580793856_n.png?_nc_cat=110&_nc_oc=AQmYHrGAZt-eEQi2RoiKd1ftBwWIwVJ6aoLu6VBEVFJDPfewZmga4rzFsXz5kvAgS4Y&_nc_ht=scontent.fbud7-2.fna&oh=7a78e5c7f3a81e911a8b80e07506040c&oe=5E971BFB)
+
 * **statisztika oldal** - itt megtekinthetjük a futó statisztikákat. (az alsó két gombbal emailt küldhetünk magunknak, ehhez az adatokat módosítanunk kell a config.ini fileban -> kulcs = érték)
 
 ![](https://scontent.fbud4-1.fna.fbcdn.net/v/t1.15752-9/82485406_1437645623070639_6984662484623818752_n.png?_nc_cat=100&_nc_oc=AQnmiQkjgt1lxAGUHyHckllnPu_GmcWhd44VA_6s7sEpYIA68eLSZGLxppIsbZPja48&_nc_ht=scontent.fbud4-1.fna&oh=c07f716eb9db4ba058b8e4888f17b725&oe=5E9A0E24)
+
